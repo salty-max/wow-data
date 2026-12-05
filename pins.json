@@ -2,11 +2,11 @@
   "builds": {
     "classic": {
       "product": "wow_classic_era",
-      "build": "1.15.9.70576"
+      "build": "1.15.9.71313"
     },
     "forever": {
       "product": "wowf",
-      "build": "1.60.1.71139"
+      "build": "1.60.1.71309"
     }
   },
   "repos": {
