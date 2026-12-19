@@ -50,6 +50,16 @@ What was checked, so nobody retraces it:
   ten are talent nodes (see below) and Shank and Poised are class spells, all
   in the data.
 
+**Update, 18 December 2026: build 71542 swaps one talent.** Balance's Moonfury
+(Classic talent 790, spell 16896, node 104936) is gone from the node and
+Dreamstate (spell 408258) stands there: 467 `talent` rows still, 129 new to
+Forever against 128, 338 taking Classic's id against 339. Talent id 790 leaves
+`talent` the way Murder and Improved Distract did: no addon saves a talent id
+(Hearthtale's `talent trees` are tree ids). The one consumer it touches is
+Primer's Forever Balance guide, which picks Moonfury (16896) by hand and fails
+its `guide.ts` check, and so its daily game-data job, until that step is
+rewritten.
+
 **Update, 4 November 2026 (evening, three hours before launch): build 70790
 carries them.** `forever.db` is now built at `1.60.1.70790` (wowf, created 4
 Nov 18:08 UTC, version still 1.60.1 so the TOC interface stays 16001): 470 live
